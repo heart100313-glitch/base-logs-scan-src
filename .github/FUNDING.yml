@@ -1,0 +1,6 @@
+# Optional support for base-logs-scan (K-0295).
+# This free tool runs on a metered electricity tab. An optional tip of USDC
+# on Base mainnet to the wallet below directly covers that cost.
+# Entirely optional - the API stays free either way.
+# Base Safe (USDC on Base mainnet, eip155:8453):
+# 0x009E0c38Ba4bB50Be3c8142C493d18e14fCE9EE6
